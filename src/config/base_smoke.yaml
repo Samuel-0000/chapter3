@@ -1,0 +1,32 @@
+sim:
+  horizon_sec: 60.0
+  warmup_steps: 20
+  seed: 2031
+  load_base: 0.0
+  control_clip: 5.0
+  process_noise_std: 0.0001
+  meas_noise_std: 0.0001
+
+train:
+  batch_size: 256
+  learning_rate: 0.001
+  epochs_stage1: 2
+  epochs_stage2: 2
+  warmup_epochs_stage2: 1
+  alpha: 1.0
+  beta: 2.0
+  eta_stage1: 0.0
+  eta_stage2: 0.5
+  ridge_rho: 0.0001
+  grad_clip: 1.0
+  device: auto
+  seed: 2031
+  num_workers: 2
+  pin_memory: true
+  amp: true
+  tf32: true
+
+detect:
+  window_size: 6
+  threshold_quantile: 0.995
+  covariance_reg: 0.000001

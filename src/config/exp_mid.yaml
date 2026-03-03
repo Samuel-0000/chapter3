@@ -1,0 +1,9 @@
+experiment:
+  n_train_episodes: 40
+  n_val_episodes: 10
+  n_calib_episodes: 80
+  n_eval_h0_episodes: 80
+  n_eval_h1_episodes: 80
+  wcr_scan: [0.001, 0.005, 0.01, 0.05, 0.1]
+  l_scan: [5, 10, 20, 30]
+  results_dir: outputs_mid

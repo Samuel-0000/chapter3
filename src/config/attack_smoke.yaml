@@ -1,0 +1,11 @@
+attack:
+  mode: sensor_replay
+  attack_start_sec: 40.0
+  record_sec: 10.0
+  attack_sec: 15.0
+  replay_ref_policy: best_match
+  replay_match_lookback_sec: 4.0
+  replay_match_cycles: 6
+  replay_align_mode: offset_drift
+  replay_blend_sec: 0.3
+  replay_drift_clip: 0.02

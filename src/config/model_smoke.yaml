@@ -1,0 +1,9 @@
+model:
+  window_length: 10
+  n_z: 32
+  d_model: 64
+  n_heads: 4
+  n_layers: 2
+  ffn_ratio: 2
+  dropout: 0.1
+  pred_steps: 3
